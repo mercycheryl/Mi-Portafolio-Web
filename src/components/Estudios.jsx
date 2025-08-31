@@ -2,9 +2,10 @@ function Estudios() {
     return (
         <div className="seccion">
             <h2>Estudios</h2>
+            <p></p>
             <ul>
-                <li>Bachillerato Técnico en Informática en la Unidad Educativa "Malchingui"</li>
-                <li>Estudiante de Tecnología en Desarrollo de Software - EPN (Tercer semestre)</li>
+                <li>2019 - 2022: Bachillerato Técnico en Informática - Unidad Educativa "Malchingui".</li>
+                <li>2022 - Presente: Tecnología Superior en Desarrollo de Software - Escuela Politécnica Nacional (Cuarto semestre).</li>
             </ul>
         </div>
     );
